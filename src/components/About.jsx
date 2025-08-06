@@ -8,7 +8,7 @@ const About = () => {
       <div className="w-full max-w-4xl glassy-box p-6 md:p-10 text-center shadow-md rounded-2xl">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-gray-800">About Us</h2>
         <p className="text-gray-600 leading-relaxed text-sm md:text-base">
-          We are a team of passionate developers focused on building innovative solutions that solve real-world problems. Our mission is to empower individuals through technology, streamline processes, and promote sustainability through our digital products.
+As an educator, I’ve witnessed firsthand the challenges students face in accessing structured, reliable, and engaging study materials. That’s why I founded Digital Patshala — a centralized, all-in-one study guide built to support learners at every stage of their academic journey. With multiple program modes and carefully curated resources, our platform is designed to simplify learning, reduce overwhelm, and foster self-paced progress. My mission with Digital Patshala is to bridge the gap between traditional education and modern learning needs — making quality education more accessible, organized, and empowering for every student.
         </p>
       </div>
 
@@ -16,9 +16,8 @@ const About = () => {
       <div className="w-full max-w-4xl glassy-box p-6 md:p-10 shadow-md rounded-2xl">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center text-gray-800">Contact Us</h2>
         <div className="text-gray-600 text-sm md:text-base space-y-2">
-          <p><span className="font-semibold text-gray-700">Email:</span> contact@example.com</p>
-          <p><span className="font-semibold text-gray-700">Phone:</span> +91 98765 43210</p>
-          <p><span className="font-semibold text-gray-700">Address:</span> 2/12 H.I.G Housing Complex , Bidhannagar, Durgapur, India</p>
+          <p><span className="font-semibold text-gray-700">Email:</span> nilanjanchatterjee1@gmail.com</p>
+          <p><span className="font-semibold text-gray-700">Phone:</span> +91 9832162348</p>
           <p><span className="font-semibold text-gray-700">Support Hours:</span> Mon - Fri, 10:00 AM - 6:00 PM</p>
         </div>
       </div>

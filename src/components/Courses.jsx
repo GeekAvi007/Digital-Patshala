@@ -3,12 +3,12 @@ import React from "react";
 export default function Courses() {
   // Course Images: WA0019 to WA0024
   const dummyCourses = [
-    { title: "React Beginner", price: "₹999", rating: "⭐⭐⭐⭐", image: "/IMG-20250731-WA0019.jpg" },
-    { title: "Advanced Node.js", price: "₹1299", rating: "⭐⭐⭐⭐⭐", image: "/IMG-20250731-WA0020.jpg" },
-    { title: "Full Stack Crash", price: "₹1599", rating: "⭐⭐⭐", image: "/IMG-20250731-WA0021.jpg" },
-    { title: "Frontend Mastery", price: "₹1199", rating: "⭐⭐⭐⭐", image: "/IMG-20250731-WA0022.jpg" },
-    { title: "Backend Bootcamp", price: "₹1099", rating: "⭐⭐⭐", image: "/IMG-20250731-WA0023.jpg" },
-    { title: "JavaScript Deep Dive", price: "₹899", rating: "⭐⭐⭐⭐", image: "/IMG-20250731-WA0024.jpg" },
+    { title: "NEET 45 Days CRASH COURSE", price: "₹999", rating: "⭐⭐⭐⭐", image: "/IMG-20250731-WA0019.jpg" },
+    { title: "NEET Crash Course", price: "₹1299", rating: "⭐⭐⭐⭐⭐", image: "/IMG-20250731-WA0020.jpg" },
+    { title: "IIT JEE 45 Days Crash Course", price: "₹1599", rating: "⭐⭐⭐", image: "/IMG-20250731-WA0021.jpg" },
+    { title: "IIT JEE Crash Course", price: "₹1199", rating: "⭐⭐⭐⭐", image: "/IMG-20250731-WA0022.jpg" },
+    // { title: "Backend Bootcamp", price: "₹1099", rating: "⭐⭐⭐", image: "/IMG-20250731-WA0023.jpg" },
+    // { title: "JavaScript Deep Dive", price: "₹899", rating: "⭐⭐⭐⭐", image: "/IMG-20250731-WA0024.jpg" },
   ];
 
   // Study Materials: WA0025 to WA0046
@@ -49,7 +49,7 @@ export default function Courses() {
       </section>
 
       {/* Study Materials Section */}
-<section className="w-full max-w-6xl">
+{/* <section className="w-full max-w-6xl">
   <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6 text-center">Study Materials</h2>
   <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
     {Array.from({ length: 22 }, (_, i) => {
@@ -74,7 +74,7 @@ export default function Courses() {
       );
     })}
   </div>
-</section>
+</section> */}
 
       <footer className="bg-white shadow-inner border-t border-gray-200 mt-10 w-full">
         <div className="max-w-7xl mx-auto px-4 py-6 flex flex-col sm:flex-row justify-between items-center text-sm text-gray-600">

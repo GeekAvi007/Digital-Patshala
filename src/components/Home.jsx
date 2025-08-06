@@ -155,7 +155,7 @@ export const Home = () => {
             <div className="flex justify-center lg:justify-end">
               <img
                 alt="Product screenshot"
-                src="/IMG-20250731-WA0044.jpg"
+                src="/newbg.jpg"
                 className="max-w-full h-auto rounded-xl shadow-xl ring-1 ring-gray-400/10"
               />
             </div>
